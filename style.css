@@ -262,19 +262,19 @@ body {
 .pink {
   background: var(--pink);
   top: 80px;
-  right: 90px;
+  right: 110px;
 }
 
 .green {
   background: var(--green);
   bottom: 80px;
-  right: 60px;
+  right: 80px;
 }
 
 .blue {
   background: var(--blue);
   top: 200px;
-  right: 20px;
+  right: 50px;
 }
 
 /* ABOUT SECTION */
